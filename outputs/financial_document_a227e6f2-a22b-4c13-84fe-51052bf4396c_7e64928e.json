@@ -1,0 +1,73 @@
+{
+  "mode": "local",
+  "company": null,
+  "period": "Q2 2025",
+  "revenue": "25,500",
+  "revenue_growth_yoy": null,
+  "net_income": "$1.2B",
+  "eps": "1",
+  "free_cash_flow": "1",
+  "gross_margin": null,
+  "debt": "1",
+  "cash": "37",
+  "deliveries": null,
+  "guidance_outlook": "Outlook 10 Profit While we continue to execute on innovations to reduce the cost of manufacturing and operations, over time, we expect our hard ware- Certain statements in this update, including, but not limited to, statements in the “Outlook” section; statements relating to the development, strategy, ramp, production and capacity, demand and market growth, cost, pricing and profitability, investment,",
+  "overall_sentiment": "negative",
+  "raw": {
+    "query": "Analyze this financial document for investment insights",
+    "document_characters": 39035,
+    "metrics": {
+      "company": null,
+      "period": "Q2 2025",
+      "revenue": "Total revenues 25,500 25,182 25,707 19,335 22,496 -12%",
+      "revenue_value": "25,500",
+      "revenue_yoy_percent": null,
+      "net_income": "$1.2B GAAP net income",
+      "net_income_value": "$1.2B",
+      "eps": "1",
+      "free_cash_flow": "1",
+      "automotive_margin_percent": null,
+      "debt_levels": "Current portion of debt and finance leases (1) 2,264 2,291 2,456 2,237 2,040",
+      "debt_value": "1",
+      "cash_line": "Effect of exchange rate changes on cash and cash equivalents and restricted cash (37) 108 (133) 40 111",
+      "cash_value": "37",
+      "deliveries": null,
+      "guidance_outlook": "Outlook 10 Profit While we continue to execute on innovations to reduce the cost of manufacturing and operations, over time, we expect our hard ware- Certain statements in this update, including, but not limited to, statements in the “Outlook” section; statements relating to the development, strategy, ramp, production and capacity, demand and market growth, cost, pricing and profitability, investment,"
+    },
+    "agents": [
+      {
+        "name": "FinancialAnalyst",
+        "summary": "This analysis is based solely on the provided document text.\nIt does not use external data sources and should not be treated as investment advice.",
+        "bullets": [
+          "- The document reports on revenue; compare growth versus prior periods.",
+          "- Profitability metrics are discussed (net income / profit); review margins and trends.",
+          "- Cash flow information is present; check operating cash flow and free cash flow sustainability.",
+          "- Capital structure and debt levels are mentioned; evaluate leverage and interest coverage.",
+          "- Management guidance / outlook is provided; consider assumptions and macro risks."
+        ]
+      },
+      {
+        "name": "RiskAssessor",
+        "summary": "The following items summarize potential risk themes extracted from the document.\nThis is a screening tool; always perform a full risk review before making decisions.",
+        "bullets": [
+          "- The document explicitly discusses risks or uncertainty; review the risk factors section in detail.",
+          "- Regulatory or legal topics are mentioned; assess exposure to regulatory changes.",
+          "- Competitive dynamics are described; consider market share and pricing pressure.",
+          "- Liquidity is discussed; verify short-term obligations and available credit lines."
+        ]
+      },
+      {
+        "name": "InvestmentAdvisor",
+        "summary": "The document can inform your investment research, but it is not sufficient on its own. Use it together with independent data, valuation work, and professional advice where appropriate.",
+        "bullets": [
+          "Clarify your investment horizon, risk tolerance, and liquidity needs before acting on this information.",
+          "Compare the issuer's revenue, profitability, and cash flow trends with peers and benchmarks.",
+          "Review leverage, interest coverage, and debt maturity profile to understand balance-sheet risk.",
+          "Read the risk factors section in full; treat optimistic guidance as one scenario, not a guarantee.",
+          "Consider diversifying across sectors, asset classes, and geographies instead of concentrating in a single name."
+        ]
+      }
+    ],
+    "disclaimer": "This output is generated automatically from the uploaded document and is provided for information and educational purposes only. It is not investment, legal, tax, or accounting advice."
+  }
+}
